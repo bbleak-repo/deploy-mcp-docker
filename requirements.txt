@@ -1,0 +1,2 @@
+# Python requirements for MCP Docker deployment
+pyyaml>=6.0
